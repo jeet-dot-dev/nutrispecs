@@ -1,0 +1,51 @@
+# Frontend
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Machine learning
+*.pth
+*.pt
+*.onnx
+*.ckpt
+/backend/models/class_names.json
+/backend/models/model_config.json
+/backend/models/training_metrics.json
+
+# Datasets and database
+/backend/data/raw/*
+/backend/data/processed/*
+/backend/data/database/*.db
+/backend/data/database/*.db-*
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Keep directory placeholders
+!.gitkeep
+
+# Keep reviewed source mappings and their provenance with the import scripts.
+!/backend/data/processed/food_mapping.json
+!/backend/data/processed/mapping_report.md

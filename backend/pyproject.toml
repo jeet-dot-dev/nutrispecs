@@ -1,0 +1,3 @@
+[tool.ruff]
+# The Colab-exported architecture is retained byte-for-byte.
+extend-exclude = ["app/ml/model.py"]

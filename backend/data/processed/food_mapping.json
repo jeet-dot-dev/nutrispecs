@@ -1,0 +1,138 @@
+{
+  "samosa": {
+    "display_name": "Samosa",
+    "source_food_name": "Vegetable samosa",
+    "source_record_id": "BFP431",
+    "source_dataset": "INDB 2024.11",
+    "source_url": "https://www.anuvaad.org.in/wp-content/uploads/2020/07/Anuvaad_INDB_2024.11.xlsx",
+    "nutrition_basis": "per_100g",
+    "recipe_variant": "Vegetable filling",
+    "review_status": "verified",
+    "match_type": "recipe_variant"
+  },
+  "pizza": {
+    "display_name": "Pizza",
+    "source_food_name": "Cheese pizza",
+    "source_record_id": "ASC376",
+    "source_dataset": "INDB 2024.11",
+    "source_url": "https://www.anuvaad.org.in/wp-content/uploads/2020/07/Anuvaad_INDB_2024.11.xlsx",
+    "nutrition_basis": "per_100g",
+    "recipe_variant": "Cheese pizza",
+    "review_status": "verified",
+    "match_type": "recipe_variant"
+  },
+  "burger": {
+    "display_name": "Burger",
+    "source_food_name": "Vegetable burger",
+    "source_record_id": "ASC375",
+    "source_dataset": "INDB 2024.11",
+    "source_url": "https://www.anuvaad.org.in/wp-content/uploads/2020/07/Anuvaad_INDB_2024.11.xlsx",
+    "nutrition_basis": "per_100g",
+    "recipe_variant": "Vegetable patty burger",
+    "review_status": "verified",
+    "match_type": "recipe_variant"
+  },
+  "idli": {
+    "display_name": "Idli",
+    "source_food_name": "Idli",
+    "source_record_id": "ASC144",
+    "source_dataset": "INDB 2024.11",
+    "source_url": "https://www.anuvaad.org.in/wp-content/uploads/2020/07/Anuvaad_INDB_2024.11.xlsx",
+    "nutrition_basis": "per_100g",
+    "recipe_variant": "Plain idli",
+    "review_status": "verified",
+    "match_type": "exact"
+  },
+  "masala_dosa": {
+    "display_name": "Masala Dosa",
+    "source_food_name": "Masala dosa",
+    "source_record_id": "ASC146",
+    "source_dataset": "INDB 2024.11",
+    "source_url": "https://www.anuvaad.org.in/wp-content/uploads/2020/07/Anuvaad_INDB_2024.11.xlsx",
+    "nutrition_basis": "per_100g",
+    "recipe_variant": "Masala dosa",
+    "review_status": "verified",
+    "match_type": "exact"
+  },
+  "jalebi": {
+    "display_name": "Jalebi",
+    "source_food_name": "JALEBI",
+    "source_record_id": "498",
+    "source_dataset": "Barbeque Nation menu nutrition (2024-11-20)",
+    "source_url": "https://bn.barbequenation.com/sites/default/files/2024-12/BNHL%20NV%20Final.pdf#page=20",
+    "nutrition_basis": "per_100g",
+    "recipe_variant": "Barbeque Nation restaurant jalebi",
+    "review_status": "verified",
+    "match_type": "exact",
+    "typical_serving_grams": 100,
+    "label_nutrients": {
+      "source_weight_grams": 100,
+      "calories_kcal": 323.78,
+      "protein_g": 4.11,
+      "carbohydrates_g": 43.8,
+      "fat_g": 15.19,
+      "fiber_g": 0
+    }
+  },
+  "fried_rice": {
+    "display_name": "Fried Rice",
+    "source_food_name": "Chinese fried rice",
+    "source_record_id": "ASC129",
+    "source_dataset": "INDB 2024.11",
+    "source_url": "https://www.anuvaad.org.in/wp-content/uploads/2020/07/Anuvaad_INDB_2024.11.xlsx",
+    "nutrition_basis": "per_100g",
+    "recipe_variant": "Chinese fried rice",
+    "review_status": "verified",
+    "match_type": "alternative_name"
+  },
+  "momos": {
+    "display_name": "Momos",
+    "source_food_name": "Mixed Vegetable Momos",
+    "source_record_id": "101-2-2-1",
+    "source_dataset": "Prasuma product nutrition label",
+    "source_url": "https://www.prasuma.com/product/mixed-vegetable-momos-15pcs",
+    "nutrition_basis": "per_100g",
+    "recipe_variant": "Fully cooked mixed vegetable momos",
+    "review_status": "verified",
+    "match_type": "recipe_variant",
+    "label_nutrients": {
+      "source_weight_grams": 100,
+      "calories_kcal": 174.31,
+      "protein_g": 5.21,
+      "carbohydrates_g": 27.68,
+      "fat_g": 4.75,
+      "fiber_g": null
+    }
+  },
+  "butter_naan": {
+    "display_name": "Butter Naan",
+    "source_food_name": "TANDOORI BUTTER NAAN",
+    "source_record_id": "853",
+    "source_dataset": "Barbeque Nation menu nutrition (2024-11-20)",
+    "source_url": "https://bn.barbequenation.com/sites/default/files/2024-12/BNHL%20NV%20Final.pdf#page=36",
+    "nutrition_basis": "per_100g",
+    "recipe_variant": "Barbeque Nation tandoori butter naan",
+    "review_status": "verified",
+    "match_type": "alternative_name",
+    "typical_serving_grams": 120,
+    "label_nutrients": {
+      "source_weight_grams": 120,
+      "calories_kcal": 236.95,
+      "protein_g": 5.89,
+      "carbohydrates_g": 42.2,
+      "fat_g": 4.55,
+      "fiber_g": 1.57
+    }
+  },
+  "dhokla": {
+    "display_name": "Dhokla",
+    "source_food_name": "Dhokla",
+    "source_record_id": "ASC474",
+    "source_dataset": "INDB 2024.11",
+    "source_url": "https://www.anuvaad.org.in/wp-content/uploads/2020/07/Anuvaad_INDB_2024.11.xlsx",
+    "nutrition_basis": "per_100g",
+    "recipe_variant": "Dhokla",
+    "review_status": "verified",
+    "match_type": "exact"
+  }
+}
